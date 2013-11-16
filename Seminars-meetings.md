@@ -1,0 +1,1 @@
+* The first meeting took place at the clubhouse on November 15th 2013 and there the group was started.
