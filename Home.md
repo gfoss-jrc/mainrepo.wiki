@@ -10,6 +10,8 @@ A list of planned and proposed seminars.
 
 A list of planned and proposed courses.
 
-# [[Documentation]]
+# [[Documentation/Resources]]
 
 Links to useful documentation related to (G)FOSS.
+
+# [[Contact/Join us]]
