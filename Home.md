@@ -4,7 +4,7 @@ This is the Wiki of the gfoss-jrc group. We can use it for adding information ab
 
 A list of members and a short description of their interest and activities.
 
-# [[Seminars]]
+# [[Seminars/Meetings]]
 
 A list of planned and proposed seminars.
 
