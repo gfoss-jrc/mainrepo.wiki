@@ -1,3 +1,5 @@
+This is the Wiki of the gfoss-jrc group. We can use it for adding information about the group and its activities. Please, feel free to add content to any section or suggest a new one.
+
 # [[Members]]
 
 A list of members and a short description of their interest and activities.
