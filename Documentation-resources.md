@@ -4,4 +4,4 @@
 
 # R
 
-* R introductory course [presentation](https://dl.dropboxusercontent.com/u/62560154/cursoR_AIL/introduccion.html#/) and [source code](https://github.com/javimarlop/rcourse)
+* R introductory course [presentation](https://dl.dropboxusercontent.com/u/62560154/cursoR_AIL/introduccion.html#/) **in Spanish** and [source code](https://github.com/javimarlop/rcourse)
