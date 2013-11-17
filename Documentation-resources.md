@@ -1,6 +1,6 @@
 # GRASS GIS
 
-* Short introductory [course](http://fobos.inf.um.es/caldum.org/doku.php?id=introgissl) to GRASS GIS **in Spanish**
+* Short introductory [course](http://fobos.inf.um.es/caldum.org/doku.php?id=introgissl) to GRASS GIS 6.4 **in Spanish**
 
 # R
 
