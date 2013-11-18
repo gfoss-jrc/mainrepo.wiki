@@ -1,6 +1,16 @@
+# Git
+
+* Git [tutorial] (https://github.com/seanmcnamara/git-tutorial/blob/master/git-how-to.txt)
+
 # GRASS GIS
 
 * Short introductory [course](http://fobos.inf.um.es/caldum.org/doku.php?id=introgissl) to GRASS GIS 6.4 **in Spanish**
+* Introductory course to GRASS GIS **in Italian** 
+[lesson 1] (http://www.slideshare.net/madi468/corso-di-modelli-e-gis-per-lambiente-1)
+[lesson 2] (http://www.slideshare.net/madi468/corso-di-modelli-e-gis-per-lambiente-2)
+[lesson 3] (http://www.slideshare.net/madi468/lez-3-corso-di-modelli-e-gis-per-lambiente)
+[lesson 4] (http://www.slideshare.net/madi468/lez-4-corso-di-modelli-e-gis-per-lambiente)
+[lesson 5] (http://www.slideshare.net/madi468/lez5)
 
 # R
 
