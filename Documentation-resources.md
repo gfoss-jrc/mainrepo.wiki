@@ -17,6 +17,16 @@
 
 * GRASS GIS [Tutorials] (http://grass.osgeo.org/documentation/tutorials/)
 
+* GRASS user [Mailing List] (http://lists.osgeo.org/listinfo/grass-user)
+
+# OSGeo
+
+* The [Open Source Geospatial Foundation] (http://www.osgeo.org/)
+
+* The [OSGeo-Live] (http://live.osgeo.org/en/index.html) project
+
+* OSGeo [Mailing Lists] (http://lists.osgeo.org/mailman/listinfo)
+
 # R
 
 * R introductory course [presentation](https://dl.dropboxusercontent.com/u/62560154/cursoR_AIL/introduccion.html#/) **in Spanish** and [source code](https://github.com/javimarlop/rcourse)
