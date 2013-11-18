@@ -20,3 +20,5 @@
 # R
 
 * R introductory course [presentation](https://dl.dropboxusercontent.com/u/62560154/cursoR_AIL/introduccion.html#/) **in Spanish** and [source code](https://github.com/javimarlop/rcourse)
+
+* 1000 R [tutorials/Links] (https://stat.ethz.ch/pipermail/bioconductor/2010-June/033791.html) 
