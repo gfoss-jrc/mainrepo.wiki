@@ -1,0 +1,3 @@
+[OSGeo](http://www.osgeo.org/) [Charter Member](http://www.osgeo.org/content/foundation/members/voting_members.html) and [Advocate](http://wiki.osgeo.org/wiki/OSGeo_Advocate#Margherita_Di_Leo).
+GRASS GIS [enthusiast](http://grasswiki.osgeo.org/wiki/User:Madi) and member of the GRASS GIS Project Steering [Committee](http://grasswiki.osgeo.org/wiki/PSC).
+Grant holder at the [Forest](http://forest.jrc.ec.europa.eu/team/person/35/detail/) Resources and Climate Unit at JRC.
