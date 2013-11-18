@@ -1,4 +1,4 @@
-* [[Marguerita Di Leo]]
+* [[Margherita Di Leo]]
 * [[Javier Martínez-López]]
 * [[Jon Olav Skoien]]
 * ...
