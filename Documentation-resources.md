@@ -35,7 +35,7 @@
 
 * A [tutorial] (http://www.carsonfarmer.com/2013/11/statistical-modeling-python-introduction/) on using Python for introductory statistical analysis 
 
-* [PySAL] (https://geodacenter.asu.edu/projects/pysal#!): Open Source Python Library for Spatial Analytical Functions
+* [PySAL] (https://geodacenter.asu.edu/projects/pysal#!): Open Source Python Library for Spatial Analytical Functions. And [here] (http://bit.ly/168a9h7) some workshop material.
 
 # R
 
