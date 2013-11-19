@@ -3,7 +3,7 @@
 * Biology
 
 ### Working on:
-* Map making for the humanitarian sector ([have a look](http://ercportal.jrc.ec.europa.eu/))
+* Map making for the humanitarian sector
 
 ### Interested in:
 * Cartography (web & desktop)
