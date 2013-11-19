@@ -3,4 +3,4 @@
 * [[Jon Olav Skoien]]
 * ...
 
-(Please, add your name and a description of your research topics and interests whithin a new page)
+(Please, add your name and a description of your research topics and interests within a new page)
