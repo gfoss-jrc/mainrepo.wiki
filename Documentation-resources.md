@@ -27,6 +27,11 @@
 
 * OSGeo [Mailing Lists] (http://lists.osgeo.org/mailman/listinfo)
 
+# Python
+
+* A [tutorial] (http://www.carsonfarmer.com/2013/11/statistical-modeling-python-introduction/) on using Python for introductory statistical analysis 
+* [PySAL] (https://geodacenter.asu.edu/projects/pysal#!): Open Source Python Library for Spatial Analytical Functions
+
 # R
 
 * R introductory course [presentation](https://dl.dropboxusercontent.com/u/62560154/cursoR_AIL/introduccion.html#/) **in Spanish** and [source code](https://github.com/javimarlop/rcourse)
