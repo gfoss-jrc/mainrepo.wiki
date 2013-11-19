@@ -29,7 +29,12 @@
 
 # Python
 
+* [50] (http://www.efytimes.com/e1/fullnews.asp?edid=117094#!) Free eBooks on Python
+
+* Python courses on Coursera: [Interactive Python] (https://www.coursera.org/course/interactivepython) and [Learn to Program: The Fundamentals] (https://www.coursera.org/course/programming1)
+
 * A [tutorial] (http://www.carsonfarmer.com/2013/11/statistical-modeling-python-introduction/) on using Python for introductory statistical analysis 
+
 * [PySAL] (https://geodacenter.asu.edu/projects/pysal#!): Open Source Python Library for Spatial Analytical Functions
 
 # R
