@@ -1,1 +1,9 @@
 * The first meeting took place at the clubhouse on November 15th 2013 and there the group was started.
+
+# Thursday, November 21st, 12:30, place to be confirmed
+## Agenda
+
+* get to know each other for people joining for the first time
+* quick presentation of the wiki and git hub repository (how to use it, how to contribute, how to create pages etc.)
+* each participant should indicate their competencies for which can give a short seminar to the others, and a wish list for topics that would like to hear.
+* planning future meetings
