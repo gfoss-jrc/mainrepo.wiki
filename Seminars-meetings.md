@@ -1,6 +1,6 @@
 * The first meeting took place at the clubhouse on November 15th 2013 and there the group was started.
 
-# Thursday, November 21st, 12:30, place to be confirmed
+# Thursday, November 21st, 12:30, Michelangelo meeting room, bdg.26a
 ## Agenda
 
 * get to know each other for people joining for the first time
