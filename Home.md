@@ -19,3 +19,5 @@ Links to useful documentation related to (G)FOSS.
 # [[Contact/Join us]]
 
 # [[Wish list]]
+
+# [[Offer list]]
