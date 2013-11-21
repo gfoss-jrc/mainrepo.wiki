@@ -48,3 +48,5 @@
 * 1000 R [tutorials/Links] (https://stat.ethz.ch/pipermail/bioconductor/2010-June/033791.html) 
 
 * [ggplot2: Cheatsheet for Scatterplots](http://rforpublichealth.blogspot.ca/2013/11/ggplot2-cheatsheet-for-scatterplots.html?utm_content=bufferfd66e&utm_source=buffer&utm_medium=twitter&utm_campaign=Buffer)
+
+* Video: [Plotting with ggplot2: Part 1](https://www.youtube.com/watch?v=HeqHMM4ziXA&feature=c4-overview&list=UUZA0RbbSK1IXeeJysKYRWuQ)
