@@ -17,3 +17,5 @@ A list of planned and proposed courses.
 Links to useful documentation related to (G)FOSS.
 
 # [[Contact/Join us]]
+
+# [[Wish list]]
