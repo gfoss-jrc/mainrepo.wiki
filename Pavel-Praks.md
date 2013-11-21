@@ -6,6 +6,7 @@ JRC Ispra, Institute for Energy and Transport, Energy Security Unit
 * How to visualize in GIS results of pipeline networks analyses? Limited experience with Arc Map.
 
 [Personal Web](http://sites.google.com/site/pavelpraks/)
+
 [Google Scholar](http://scholar.google.it/citations?user=iBLovBAAAAAJ)
 
 
