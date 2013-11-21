@@ -4,6 +4,8 @@
 
 # GRASS GIS
 
+* [Python scripts for GRASS GIS](http://people.su.se/~jsegu/pages/grass.html)
+
 * Short introductory [course](http://fobos.inf.um.es/caldum.org/doku.php?id=introgissl) to GRASS GIS 6.4 **in Spanish**
 
 * Introductory course to GRASS GIS **in Italian** 
@@ -28,6 +30,8 @@
 * OSGeo [Mailing Lists] (http://lists.osgeo.org/mailman/listinfo)
 
 # Python
+
+* [Python scripts for GRASS GIS](http://people.su.se/~jsegu/pages/grass.html)
 
 * [50] (http://www.efytimes.com/e1/fullnews.asp?edid=117094#!) Free eBooks on Python
 
