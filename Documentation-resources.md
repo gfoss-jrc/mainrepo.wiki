@@ -2,6 +2,8 @@
 
 * Git [tutorial] (https://github.com/seanmcnamara/git-tutorial/blob/master/git-how-to.txt)
 
+* [Git for Scientits](http://nyuccl.org/pages/GitTutorial/)
+
 # GRASS GIS
 
 * [Python scripts for GRASS GIS](http://people.su.se/~jsegu/pages/grass.html)
