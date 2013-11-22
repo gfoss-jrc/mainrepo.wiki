@@ -21,3 +21,5 @@ Links to useful documentation related to (G)FOSS.
 # [[Wish list]]
 
 # [[Offer list]]
+
+# [[GFOSS-conferences/sessions]]
