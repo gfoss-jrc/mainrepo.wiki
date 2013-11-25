@@ -8,7 +8,7 @@
 * each participant should indicate their competencies for which can give a short seminar to the others, and a wish list for topics that would like to hear.
 * planning future meetings
 
-# Wednesday, November 27th, 12:30, place to be confirmed.
+# Next meeting o be confirmed.
 ## Agenda
 
 * OSGEO live CD
