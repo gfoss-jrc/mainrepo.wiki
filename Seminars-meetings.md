@@ -1,6 +1,14 @@
-* The first meeting took place at the clubhouse on November 15th 2013 and there the group was started.
+# Next meeting: Thu 5 Dec, h12.30, Raffaello bdg 26a
+## Agenda
 
-# Thursday, November 21st, 12:30, Michelangelo meeting room, bdg.26a
+* Introduction to OSGeo live CD
+* Presentation of a case study
+* Discussion on GRASS 7 course at JRC (potential participants, target, course content, objective, length, time)
+* 
+
+
+
+## Thursday, November 21st, 12:30, Michelangelo meeting room, bdg.26a
 ## Agenda
 
 * get to know each other for people joining for the first time
@@ -8,7 +16,4 @@
 * each participant should indicate their competencies for which can give a short seminar to the others, and a wish list for topics that would like to hear.
 * planning future meetings
 
-# Next meeting to be confirmed.
-## Agenda
-
-* OSGEO live CD
+## The first meeting took place at the clubhouse on November 15th 2013 and there the group was started.
