@@ -1,4 +1,5 @@
 * [[GRASS GIS introductory course]] (in preparation)
+* [[GRASS 7 Advanced course]] (will be organised with the help of the training unit and will be held by an external expert)
 * [[R introductory course]] (in preparation)
 * [[Python introductory course]] (volunteers needed!)
 * [[Mapserver introductory course]] (volunteers needed!)
