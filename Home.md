@@ -22,4 +22,6 @@ Links to useful documentation related to (G)FOSS.
 
 # [[Offer list]]
 
+# [[Study cases]]
+
 # [[GFOSS-conferences/sessions]]
