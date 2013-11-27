@@ -2,7 +2,7 @@
 ## Agenda
 
 * Introduction to OSGeo live CD
-* Presentation of a case study
+* Presentation of a case study: Risk assessment of an energy network: GIS view.
 * Discussion on GRASS 7 course at JRC (potential participants, target, course content, objective, length, time)
 * 
 
