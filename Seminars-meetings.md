@@ -7,7 +7,7 @@
 * 
 
 
-
+# Past meetings history
 ## Thursday, November 21st, 12:30, Michelangelo meeting room, bdg.26a
 ## Agenda
 
