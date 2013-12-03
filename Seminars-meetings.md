@@ -3,7 +3,7 @@
 
 * Introduction to [OSGeo-Live project](http://live.osgeo.org/en/index.html)
 * Presentation of a [[Case study: risk assessment of an energy network: gis view]].
-* Discussion on GRASS 7 course at JRC (potential participants, target, course content, objective, length, time)
+* Discussion on preparation of GRASS 7 course at JRC (potential participants, target, course content, objective, length, time)
 * ...
 
 
