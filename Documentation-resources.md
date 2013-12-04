@@ -45,6 +45,8 @@
 
 # R
 
+* Official [R-project](http://www.r-project.org/) web site
+
 * R introductory course [presentation](https://dl.dropboxusercontent.com/u/62560154/cursoR_AIL/introduccion.html#/) **in Spanish** and [source code](https://github.com/javimarlop/rcourse)
 
 * 1000 R [tutorials/Links] (https://stat.ethz.ch/pipermail/bioconductor/2010-June/033791.html) 
@@ -52,3 +54,5 @@
 * [ggplot2: Cheatsheet for Scatterplots](http://rforpublichealth.blogspot.ca/2013/11/ggplot2-cheatsheet-for-scatterplots.html?utm_content=bufferfd66e&utm_source=buffer&utm_medium=twitter&utm_campaign=Buffer)
 
 * Video: [Plotting with ggplot2: Part 1](https://www.youtube.com/watch?v=HeqHMM4ziXA&feature=c4-overview&list=UUZA0RbbSK1IXeeJysKYRWuQ)
+
+* Course on Coursera: [Computing for Data Analysis](https://www.coursera.org/course/compdata)
