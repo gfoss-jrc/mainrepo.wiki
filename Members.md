@@ -1,3 +1,5 @@
+53 members are on the e-mail list so far... and growing!
+
 * [[Margherita Di Leo]]
 * [[Javier Martínez-López]]
 * [[Jon Olav Skoien]]
