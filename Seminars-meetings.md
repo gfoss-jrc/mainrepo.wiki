@@ -1,7 +1,7 @@
 # Next meeting: Thu 5 Dec, h12.30, Raffaello bdg 26a
 ## Agenda
 
-* Introduction to [OSGeo-Live project](http://live.osgeo.org/en/index.html)
+* Introduction to [OSGeo-Live project](http://live.osgeo.org/en/index.html). See also this [presentation.](http://prezi.com/hv18xf8_wolq/open-source-geospatial-software-education-and-research/?utm_campaign=share&utm_medium=copy)
 * Presentation of a [[Case study: risk assessment of an energy network: gis view]].
 * Discussion on preparation of GRASS 7 course at JRC (potential participants, target, course content, objective, length, time)
 
