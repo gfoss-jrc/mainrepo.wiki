@@ -45,6 +45,8 @@
 
 # R
 
+* [Stacked area plots in R](http://menugget.blogspot.it/2013/12/data-mountains-and-streams-stacked-area.html)
+
 * [Introduction to Spatial Data and ggplot2](http://rpubs.com/RobinLovelace/intro-spatial)
 
 * Official [R-project](http://www.r-project.org/) web site
