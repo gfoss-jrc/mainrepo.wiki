@@ -14,7 +14,7 @@ A list of planned and proposed courses.
 
 # [[HowTo(s)]]
 
-A section for uploading code and receipts on how to do things with GFOSS, such as GRASS GIS, R, Python, etc.
+A section for uploading code and recipes on how to do things with GFOSS, such as GRASS GIS, R, Python, etc.
 
 # [[Documentation/Resources]]
 
