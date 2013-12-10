@@ -45,6 +45,8 @@
 
 # R
 
+* [Introduction to Spatial Data and ggplot2](http://rpubs.com/RobinLovelace/intro-spatial)
+
 * Official [R-project](http://www.r-project.org/) web site
 
 * R introductory course [presentation](https://dl.dropboxusercontent.com/u/62560154/cursoR_AIL/introduccion.html#/) **in Spanish** and [source code](https://github.com/javimarlop/rcourse)
