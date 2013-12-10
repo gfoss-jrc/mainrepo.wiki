@@ -12,6 +12,10 @@ A list of planned and proposed seminars.
 
 A list of planned and proposed courses.
 
+# [[HowTo(s)]]
+
+A section for uploading code and receipts on how to do things with GFOSS, such as GRASS GIS, R, Python, etc.
+
 # [[Documentation/Resources]]
 
 Links to useful documentation related to (G)FOSS.
