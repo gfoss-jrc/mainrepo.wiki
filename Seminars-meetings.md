@@ -1,4 +1,4 @@
-## Next meeting: February 13th - Thursday, 12.30h, Raffaello?
+## Next meeting: February 13th - Thursday, 12.30h, Raffaello (confirmed)
 
 ### Agenda
 
