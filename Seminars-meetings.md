@@ -1,4 +1,9 @@
-# Next meeting: Jan 
+# Next meeting: February 13th - Thursday, 12.30h, where?
+
+* results of the GRASS course survey?
+* specific case study?
+* Geospatial Semantic Array Programming?
+* [MIDAS](http://midas.jrc.it/RDSIdiscovery/midas/index.html) model repository?
 
 # Past meetings history
 
