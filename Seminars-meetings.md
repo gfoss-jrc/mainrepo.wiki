@@ -2,10 +2,10 @@
 
 ### Agenda
 
-* results of the GRASS course survey?
-* specific case study?
-* Geospatial Semantic Array Programming?
-* [MIDAS](http://midas.jrc.it/RDSIdiscovery/midas/index.html) model repository?
+* Results of the GRASS course survey
+* Specific case study
+* Do you know the [MIDAS](http://midas.jrc.it/RDSIdiscovery/midas/index.html) model repository?
+* Geospatial Semantic Array Programming (to be confirmed)
 
 # Past meetings history
 
