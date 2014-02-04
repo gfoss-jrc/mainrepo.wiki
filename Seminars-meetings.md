@@ -1,4 +1,4 @@
-## Next meeting: February 13th - Thursday, 12.30h, where?
+## Next meeting: February 13th - Thursday, 12.30h, Raffaello?
 
 ### Agenda
 
