@@ -1,4 +1,6 @@
-# Next meeting: February 13th - Thursday, 12.30h, where?
+## Next meeting: February 13th - Thursday, 12.30h, where?
+
+### Agenda
 
 * results of the GRASS course survey?
 * specific case study?
