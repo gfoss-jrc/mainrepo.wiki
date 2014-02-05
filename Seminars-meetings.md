@@ -5,7 +5,7 @@
 * Results of the GRASS course survey
 * Specific case study
 * Do you know the [MIDAS](http://midas.jrc.it/RDSIdiscovery/midas/index.html) model repository?
-* Geospatial Semantic Array Programming (Daniele de Rigo)
+* Semantic Array Programming (Daniele de Rigo)
 
 # Past meetings history
 
