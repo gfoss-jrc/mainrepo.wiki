@@ -5,3 +5,4 @@ List here the topics that you would like to hear during the *advanced* GRASS 7 c
 - Batch processing
 - network analysis
 - Image processing: geocoding, image fusion, composites, indices, image classification
+- New temporal data processing framework
