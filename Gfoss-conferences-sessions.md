@@ -5,5 +5,8 @@ http://meetingorganizer.copernicus.org/EGU2014/session/15502
 * HS3.3 Open Source Computing in Hydrology | PICO Session
 http://meetingorganizer.copernicus.org/EGU2014/session/14311
 
+## Events
+* [Vienna Code Sprint 2014]
+
 ## Other conferences on FOSS
 * [FOSDEM 2014](https://fosdem.org/2014/) 1-2 Feb 2014 Brussels
