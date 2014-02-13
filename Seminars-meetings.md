@@ -1,12 +1,18 @@
-## Next meeting: February 13th - Thursday, 12.30h, Raffaello 
+## Next meeting: February 26th - Wed, 12.45h
 
 ### Agenda
 
-* Results of the GRASS course survey
-* Semantic Array Programming (Daniele de Rigo) - See also the [call for papers](http://www.earthzine.org/2013/12/18/call-for-papers-geospatial-semantic-array-programming/)
 * Short notice about the [MIDAS](http://midas.jrc.it/RDSIdiscovery/midas/index.html) model repository
+* ...
 
 # Past meetings history
+
+## Thu 13 Feb, h12.45, Raffaello bdg 26a
+## Agenda
+
+* Results of the GRASS course survey
+* Semantic Array Programming (Daniele de Rigo) - See also the [call for papers](http://www.earthzine.org/2013/12/18/call-for-papers-geospatial-semantic-array-programming/)
+
 
 ## Thu 5 Dec, h12.30, Raffaello bdg 26a
 ## Agenda
