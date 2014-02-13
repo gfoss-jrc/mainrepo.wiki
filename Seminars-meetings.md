@@ -8,14 +8,14 @@
 # Past meetings history
 
 ## Thu 13 Feb, h12.45, Raffaello bdg 26a
-## Agenda
+### Agenda
 
 * Results of the GRASS course survey
 * Semantic Array Programming (Daniele de Rigo) - See also the [call for papers](http://www.earthzine.org/2013/12/18/call-for-papers-geospatial-semantic-array-programming/)
 
 
 ## Thu 5 Dec, h12.30, Raffaello bdg 26a
-## Agenda
+### Agenda
 
 * Introduction to [OSGeo-Live project](http://live.osgeo.org/en/index.html). See also this [presentation.](http://prezi.com/hv18xf8_wolq/open-source-geospatial-software-education-and-research/?utm_campaign=share&utm_medium=copy)
 * Presentation of a [[Case study: risk assessment of an energy network: gis view]].
@@ -23,7 +23,7 @@
 
 
 ## Thursday, November 21st, 12:30, Michelangelo meeting room, bdg.26a
-## Agenda
+### Agenda
 
 * get to know each other for people joining for the first time
 * quick presentation of the wiki and git hub repository (how to use it, how to contribute, how to create pages etc.)
