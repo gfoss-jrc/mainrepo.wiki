@@ -6,7 +6,7 @@ http://meetingorganizer.copernicus.org/EGU2014/session/15502
 http://meetingorganizer.copernicus.org/EGU2014/session/14311
 
 ## Events
-* [[Vienna Code Sprint 2014]]
+* [Vienna Code Sprint 2014](http://wiki.osgeo.org/wiki/Vienna_Code_Sprint_2014)
 
 ## Other conferences on FOSS
 * [FOSDEM 2014](https://fosdem.org/2014/) 1-2 Feb 2014 Brussels
