@@ -1,9 +1,9 @@
-## Next meeting: February 26th - Wed, 12.45h
+## Next meeting: February 26th - Wed, 12.30h Raffaello 26a
 
 ### Agenda
 
 * Short notice about the [MIDAS](http://midas.jrc.it/RDSIdiscovery/midas/index.html) model repository
-* ...
+* Introduction to [Generic Mapping Tools (GMT)](http://gmt.soest.hawaii.edu/) --Achille Mauri
 
 # Past meetings history
 
@@ -11,14 +11,14 @@
 ### Agenda
 
 * Results of the GRASS course survey
-* Semantic Array Programming (Daniele de Rigo) - See also the [call for papers](http://www.earthzine.org/2013/12/18/call-for-papers-geospatial-semantic-array-programming/)
+* Semantic Array Programming --Daniele de Rigo - See also the [call for papers](http://www.earthzine.org/2013/12/18/call-for-papers-geospatial-semantic-array-programming/)
 
 
 ## Thu 5 Dec, h12.30, Raffaello bdg 26a
 ### Agenda
 
-* Introduction to [OSGeo-Live project](http://live.osgeo.org/en/index.html). See also this [presentation.](http://prezi.com/hv18xf8_wolq/open-source-geospatial-software-education-and-research/?utm_campaign=share&utm_medium=copy)
-* Presentation of a [[Case study: risk assessment of an energy network: gis view]].
+* Introduction to [OSGeo-Live project](http://live.osgeo.org/en/index.html) --Margherita Di Leo. See also this [presentation.](http://prezi.com/hv18xf8_wolq/open-source-geospatial-software-education-and-research/?utm_campaign=share&utm_medium=copy)
+* Presentation of a [[Case study: risk assessment of an energy network: gis view]] --Pavel Praks.
 * Discussion on preparation of GRASS 7 course at JRC (potential participants, target, course content, objective, length, time)
 
 
@@ -26,7 +26,7 @@
 ### Agenda
 
 * get to know each other for people joining for the first time
-* quick presentation of the wiki and git hub repository (how to use it, how to contribute, how to create pages etc.)
+* quick presentation of the wiki and git hub repository (how to use it, how to contribute, how to create pages etc.) --Javier Martinez Lopez
 * each participant should indicate their competencies for which can give a short seminar to the others, and a wish list for topics that would like to hear.
 * planning future meetings
 
