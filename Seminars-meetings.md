@@ -3,6 +3,7 @@
 ### Agenda
 
 * Introduction to [Generic Mapping Tools (GMT)](http://gmt.soest.hawaii.edu/) --Achille Mauri
+* ...
 
 # Past meetings history
 
