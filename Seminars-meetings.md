@@ -3,7 +3,7 @@
 ### Agenda
 
 * Introduction to [Generic Mapping Tools (GMT)](http://gmt.soest.hawaii.edu/) --Achille Mauri
-* Quick test of [rMaps](http://rmaps.github.io/)
+* Test of [rMaps](http://rmaps.github.io/)
 
 # Past meetings history
 
