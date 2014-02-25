@@ -6,6 +6,8 @@
 
 # GRASS GIS
 
+* [Install GRASS70 in Ubunut](https://launchpad.net/~grass/+archive/grass-devel)
+
 * [Python scripts for GRASS GIS](http://people.su.se/~jsegu/pages/grass.html)
 
 * Short introductory [course](http://fobos.inf.um.es/caldum.org/doku.php?id=introgissl) to GRASS GIS 6.4 **in Spanish**
