@@ -1,14 +1,20 @@
+Cat. 30 Grant-holder
+Energy Systems Evaluation Unit
+Institute of Energy and Transport
+JRC Ispra
+
 ### Background in:
 * Computer Science
 * Information Systems
 
 ### Working on:
-* Electro-mobility Modelling with emphasis on infrastructure placement and geospatial aspects
+* Electro-mobility Modelling with emphasis on infrastructure placement and geo-spatial aspects
 
 ### Interested in:
-* Developing of web-GIS applications
+* Developing web-GIS applications
 
 ### Would like to play with:
 * Python
-* QGIS
+* R
+* GRASS
 * Google Maps API, Nokia HERE Maps API, OpenStreetMaps etc 
