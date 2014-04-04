@@ -4,6 +4,9 @@ Introduction to GRASS GIS 7
 ### Instructor
 Dr. Markus Neteler
 
+### Time and venue
+9.00 - 17.00 Raffaello room, bdg 26a
+
 ### Course content
 - Import/export of data
 - Geospatial data visualization
