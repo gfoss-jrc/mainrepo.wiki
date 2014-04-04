@@ -38,7 +38,5 @@ standalone installer: http://grass.osgeo.org/grass70/binary/mswindows/native/Win
 GRASS GIS 7 has been packaged for a series of distributions. For a list, see the download Web page at: http://grass.osgeo.org/grass70/binary/linux/
 
 **Apple Machintosh Mac OSX**
-Download: http://grass.osgeo.org/download/software/mac-osx/
--> Michael Barton
-    --> http://grassmac.wikidot.com/downloads
-          --> GRASS GIS 7 (the new beta1 is not yet ready for download)
+Download: grassmac.wdfiles.com/local--files/downloads/GRASS-7.0beta1.pkg.zip
+Instructions: http://grassmac.wikidot.com/
