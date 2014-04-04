@@ -33,10 +33,10 @@ Terrain analysis (slope, aspect, viewshed, profiles), rescaling, reclassificatio
 **Second day**
 
 * Vector analysis (with exercises)
-Geometry 1: extraction, intersection, union, dissolve, distance, generalization
-Geometry 2: command line editing versus graphical digitizer
-Attributes: DB backends, attribute selection (simple and SQL), updated DB records, table join
-From 2D to 3D: extrusion
+Geometry 1: extraction, intersection, union, dissolve, distance, generalization;
+Geometry 2: command line editing versus graphical digitizer;
+Attributes: DB backends, attribute selection (simple and SQL), updated DB records, table join;
+From 2D to 3D: extrusion;
 Metadata management
 
 * Vector Topology
@@ -51,8 +51,8 @@ Lunch break
 Notes on DTM and DSM extraction
 
 * Raster processing (with exercises)
-Interpolation methods
-Resampling
+Interpolation methods;
+Resampling;
 Reprojection of maps
 
 
