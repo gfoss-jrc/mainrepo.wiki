@@ -85,3 +85,8 @@ GRASS GIS 7 has been packaged for a series of distributions. For a list, see the
 Download: [grassmac.wdfiles.com/local--files/downloads/GRASS-7.0beta1.pkg.zip](grassmac.wdfiles.com/local--files/downloads/GRASS-7.0beta1.pkg.zip)
 
 Instructions: http://grassmac.wikidot.com/
+
+### Dataset:
+
+Please download the following dataset: http://grass.meteo.uni.wroc.pl/download/sample-data/
+-> GRASS 7 full data (145MB)
