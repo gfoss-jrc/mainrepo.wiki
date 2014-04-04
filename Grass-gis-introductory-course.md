@@ -8,12 +8,53 @@ Dr. Markus Neteler
 9.00 - 17.00 Raffaello room, bdg 26a
 
 ### Course content
-- Import/export of data
-- Geospatial data visualization
-- Vector geometry, topology, attribute management
-- Raster analysis
-- Integrated vector/raster processing
-- GRASS GIS exercises
+**First day**
+
+* Introduction
+Who is the presenter; course overview
+What is OSGeo, GRASS GIS, where to find help
+
+* Hands-on
+Software installation
+Course data usage
+QGIS 2 Processing-GRASS GIS Integration
+Quick journey with prepared location: 2D, nviz, map swipe tool 
+Map import and location creation (via wizard, and via command line) 
+
+Lunch break
+
+* Map visualization (with exercises)
+Visualization of vector and raster maps, scalebar, symbols, grids, color tables, histogram
+
+* Raster analysis (with exercises)
+Terrain analysis (slope, aspect, viewshed, profiles), rescaling, reclassification, NULL data, metadata
+
+
+**Second day**
+
+* Vector analysis (with exercises)
+Geometry 1: extraction, intersection, union, dissolve, distance, generalization
+Geometry 2: command line editing versus graphical digitizer
+Attributes: DB backends, attribute selection (simple and SQL), updated DB records, table join
+From 2D to 3D: extrusion
+Metadata management
+
+* Vector Topology
+Introduction, cleaning exercise
+
+* Integrated vector/ raster processing
+Zonal statistics
+
+Lunch break
+
+* LiDAR data analysis
+Notes on DTM and DSM extraction
+
+* Raster processing (with exercises)
+Interpolation methods
+Resampling
+Reprojection of maps
+
 
 ### Course objective
 
