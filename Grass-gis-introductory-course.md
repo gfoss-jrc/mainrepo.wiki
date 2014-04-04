@@ -11,14 +11,14 @@ Dr. Markus Neteler
 **First day**
 
 * Introduction
-Who is the presenter; course overview
+Who is the presenter; course overview;
 What is OSGeo, GRASS GIS, where to find help
 
 * Hands-on
-Software installation
-Course data usage
-QGIS 2 Processing-GRASS GIS Integration
-Quick journey with prepared location: 2D, nviz, map swipe tool 
+Software installation;
+Course data usage;
+QGIS 2 Processing-GRASS GIS Integration;
+Quick journey with prepared location: 2D, nviz, map swipe tool;
 Map import and location creation (via wizard, and via command line) 
 
 Lunch break
