@@ -29,7 +29,7 @@ In order to allow for a smooth start of the course, hereby instruction for prepa
 **MSWindows**
 The new version has been packaged, you can download it as 
 
-    standalone installer: http://grass.osgeo.org/grass70/binary/mswindows/native/WinGRASS-7.0.0beta1-1-Setup.exe
+standalone installer: http://grass.osgeo.org/grass70/binary/mswindows/native/WinGRASS-7.0.0beta1-1-Setup.exe
 
 **GNU/Linux**
 GRASS GIS 7 has been packaged for a series of distributions. For a list, see the download Web page at: http://grass.osgeo.org/grass70/binary/linux/
