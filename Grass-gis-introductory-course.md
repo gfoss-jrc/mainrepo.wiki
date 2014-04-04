@@ -30,13 +30,17 @@ Participants are requested to bring their own laptop.
 In order to allow for a smooth start of the course, hereby instruction for preparing your laptop beforehand. As available, we will be using the brand new release of GRASS 7.0.0 beta 1 or a GRASS 7.0 snapshot version which will be equally fine. The binary packages of the new version will become available in these days.
 
 **MSWindows**
+
 The new version has been packaged, you can download it as 
 
 standalone installer: http://grass.osgeo.org/grass70/binary/mswindows/native/WinGRASS-7.0.0beta1-1-Setup.exe
 
 **GNU/Linux**
+
 GRASS GIS 7 has been packaged for a series of distributions. For a list, see the download Web page at: http://grass.osgeo.org/grass70/binary/linux/
 
 **Apple Machintosh Mac OSX**
-Download: grassmac.wdfiles.com/local--files/downloads/GRASS-7.0beta1.pkg.zip
+
+Download: [grassmac.wdfiles.com/local--files/downloads/GRASS-7.0beta1.pkg.zip](grassmac.wdfiles.com/local--files/downloads/GRASS-7.0beta1.pkg.zip)
+
 Instructions: http://grassmac.wikidot.com/
