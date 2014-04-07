@@ -42,7 +42,7 @@ Metadata management
 * Vector Topology
 Introduction, cleaning exercise
 
-* Integrated vector/ raster processing
+* Integrated vector/ raster processing;
 Zonal statistics
 
 Lunch break
