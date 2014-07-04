@@ -1,5 +1,5 @@
 ### Title of the course
-Introduction to GRASS GIS 7
+Introduction to GRASS GIS 7 (# 454434)
 
 ### Instructor
 Dr. Markus Neteler
