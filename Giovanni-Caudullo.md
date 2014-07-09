@@ -1,0 +1,1 @@
+Working at the JRC in the [Forest](http://forest.jrc.ec.europa.eu/team/person/19/detail/) Resources and Climate Unit as senior GIS analyst. I'm a Python GIS modeller, stepped recently into Open Source world. Topics: species distribution, landscape analysis, connectivity indices.
