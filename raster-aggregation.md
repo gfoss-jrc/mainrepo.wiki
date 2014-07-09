@@ -18,4 +18,5 @@ The script is a stand-alone as a GDAL utility, it can be parsed from command lin
 
 ####Usage####
 This aggregates the input raster with a pixel size 16 times bigger (cell factor = 4) summing the values of the 16 pixels and expanding the output raster.
+
      $python aggrepation.py /home/user/input.tif /home/user/output.tif 4 -at 'SUM' -e
