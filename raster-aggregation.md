@@ -1,5 +1,5 @@
 ####Description####
-The [aggregation.py](https://github.com/nonpenso/spatialtools/blob/master/aggregation.py) script allows raster to be upscaled according to a scale factor (a number multiple of pixel). The aggregation of pixels is computed with different statistical parameters: mean, max, min, sum and standard deviation. 
+The [aggregation.py](https://github.com/nonpenso/spatialtools/blob/master/aggregation.py) script allows raster to be upscaled according to a scale factor (a multiple factor of pixels). The aggregation of pixels is computed with different statistical parameters: mean, max, min, sum and standard deviation. It uses Numpy and GDAL modules.
 
 The script is a stand-alone as a GDAL utility, it can be parsed from command line.
 
