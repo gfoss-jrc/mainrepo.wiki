@@ -6,7 +6,7 @@ The script is a stand-alone as a GDAL utility, it can be parsed from command lin
 ####Parameters####
 * **inraster**: input raster
 * **outraster**: output raster, float 32 TIFF
-* **cellfact**: factor of cell multiplication (i.e. output cell is "cellfactor" times larger than input)
+* **cellfact**: factor of cell multiplication (i.e. output pixel size is "cellfactor"x"cellfactor" times larger than input)
 * **- at**: aggregation technique:
  - AVG: average (default)
  - SUM: sum
@@ -14,7 +14,7 @@ The script is a stand-alone as a GDAL utility, it can be parsed from command lin
  - MIN: minimum
  - STD: standard deviation
 * **-e**: it expands the output to fit a multiple of the cell factor otherwise output is reduced (default)
-* **-nd**: propagates NoData in cell computation (a cell with a NoData gives NoData), otherwise NoData are ignored (NoData cells don't contribute to computation, Nodata-only pixels give NoData)
+* **-nd**: propagates NoData in computation (a cell with a NoData gives NoData), otherwise NoData are ignored (NoData don't contribute to computation, Nodata-only cells give NoData)
 
 ####Usage####
 This aggregates the input raster with a pixel size 16 times bigger (cell factor = 4) summing the values of the 16 pixels and expanding the output raster.
