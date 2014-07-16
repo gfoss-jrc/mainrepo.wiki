@@ -31,7 +31,7 @@
 * Discussion on preparation of GRASS 7 course at JRC (potential participants, target, course content, objective, length, time)
 
 
-## Thu 21 Nov, 12:30h, Michelangelo meeting room, bdg.26a
+## Thu 21 Nov, 12:30h, Michelangelo, bdg.26a
 ### Agenda
 
 * get to know each other for people joining for the first time
@@ -39,4 +39,4 @@
 * each participant should indicate their competencies for which can give a short seminar to the others, and a wish list for topics that would like to hear.
 * planning future meetings
 
-## The first meeting took place at the clubhouse on November 15th 2013 and there the group was started.
+### The first meeting took place at the clubhouse on November 15th 2013 and there the group was started.
