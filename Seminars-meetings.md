@@ -8,7 +8,7 @@
 
 # Past meetings history
 
-## Wed 26th Feb - 12.30h Raffaello 26a
+## Wed 26 Feb - 12.30h Raffaello 26a
 
 ### Agenda
 
@@ -16,14 +16,14 @@
 * Test of [rMaps](http://rmaps.github.io/) : [Install](https://github.com/ramnathv/rMaps)
 
 
-## Thu 13 Feb, h12.45, Raffaello bdg 26a
+## Thu 13 Feb, 12.45h, Raffaello bdg 26a
 ### Agenda
 
 * Results of the GRASS course survey
 * Semantic Array Programming --Daniele de Rigo - See also the [call for papers](http://www.earthzine.org/2013/12/18/call-for-papers-geospatial-semantic-array-programming/)
 
 
-## Thu 5 Dec, h12.30, Raffaello bdg 26a
+## Thu 5 Dec, 12.30h, Raffaello bdg 26a
 ### Agenda
 
 * Introduction to [OSGeo-Live project](http://live.osgeo.org/en/index.html) --Margherita Di Leo. See also this [presentation.](http://prezi.com/hv18xf8_wolq/open-source-geospatial-software-education-and-research/?utm_campaign=share&utm_medium=copy)
@@ -31,7 +31,7 @@
 * Discussion on preparation of GRASS 7 course at JRC (potential participants, target, course content, objective, length, time)
 
 
-## Thursday, November 21st, 12:30, Michelangelo meeting room, bdg.26a
+## Thu 21 Nov, 12:30h, Michelangelo meeting room, bdg.26a
 ### Agenda
 
 * get to know each other for people joining for the first time
