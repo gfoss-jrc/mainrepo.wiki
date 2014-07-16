@@ -64,3 +64,7 @@
 * Video: [Plotting with ggplot2: Part 1](https://www.youtube.com/watch?v=HeqHMM4ziXA&feature=c4-overview&list=UUZA0RbbSK1IXeeJysKYRWuQ)
 
 * Course on Coursera: [Computing for Data Analysis](https://www.coursera.org/course/compdata)
+
+* [Swirl](http://swirlstats.com/index.html) - R package for interactive learning
+
+* [Data Science Specialization on Coursera](https://www.coursera.org/specialization/jhudatascience/1?utm_medium=dashboard)
