@@ -2,7 +2,9 @@
 
 ### Ideas for the agenda
 
-* 
+* Standalone [script](https://github.com/gfoss-jrc/mainrepo/blob/master/aggregation.py) for the aggregation of raster maps --Giovanni Caudullo
+* Git, GitHub and [Redmine](http://www.redmine.org/) to manage the work flow with collaborators --Javier, Margherita
+* ..
 
 # Past meetings history
 
