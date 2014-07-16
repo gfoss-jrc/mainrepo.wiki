@@ -68,3 +68,7 @@
 * [Swirl](http://swirlstats.com/index.html) - R package for interactive learning
 
 * [Data Science Specialization on Coursera](https://www.coursera.org/specialization/jhudatascience/1?utm_medium=dashboard)
+
+# Redmine
+
+* [Redmine](http://www.redmine.org/)
