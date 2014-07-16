@@ -4,6 +4,8 @@
 
 * [Git for Scientits](http://nyuccl.org/pages/GitTutorial/)
 
+* [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)
+
 # GRASS GIS
 
 * [Install GRASS70 in Ubunut](https://launchpad.net/~grass/+archive/grass-devel)
