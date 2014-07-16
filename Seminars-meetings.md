@@ -1,11 +1,18 @@
-## Next meeting: February 26th - Wed, 12.30h Raffaello 26a
+## Next meeting: Probably after August
+
+### Ideas for the agenda
+
+* 
+
+# Past meetings history
+
+## Wed 26th Feb - 12.30h Raffaello 26a
 
 ### Agenda
 
 * Introduction to [Generic Mapping Tools (GMT)](http://gmt.soest.hawaii.edu/) --Achille Mauri
 * Test of [rMaps](http://rmaps.github.io/) : [Install](https://github.com/ramnathv/rMaps)
 
-# Past meetings history
 
 ## Thu 13 Feb, h12.45, Raffaello bdg 26a
 ### Agenda
