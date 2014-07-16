@@ -8,7 +8,7 @@
 
 # GRASS GIS
 
-* [Install GRASS70 in Ubunut](https://launchpad.net/~grass/+archive/grass-devel)
+* [Install GRASS70 in Ubuntu](https://launchpad.net/~grass/+archive/grass-devel)
 
 * [Python scripts for GRASS GIS](http://people.su.se/~jsegu/pages/grass.html)
 
