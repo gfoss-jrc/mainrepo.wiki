@@ -1,1 +1,1 @@
-* [Raster aggregation](https://github.com/gfoss-jrc/mainrepo/wiki/raster-aggregation): a GDAL script utility in Python to upscale raster aggregating with different statistic technics.
+* [Raster aggregation](https://github.com/gfoss-jrc/mainrepo/wiki/raster-aggregation): a GDAL stand-alone script utility in Python to upscale raster aggregating with different statistic technics.
