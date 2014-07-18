@@ -69,6 +69,8 @@
 
 * [Data Science Specialization on Coursera](https://www.coursera.org/specialization/jhudatascience/1?utm_medium=dashboard)
 
+* [Rseek](http://www.rseek.org/)
+
 # Redmine
 
 * [Redmine](http://www.redmine.org/)
