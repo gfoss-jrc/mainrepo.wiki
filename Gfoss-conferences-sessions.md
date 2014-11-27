@@ -1,9 +1,21 @@
 List of GFOSS related conferences, conference-sessions, events, in the near future:
 
 ### EGU, Vienna, 12-17 April 2015
+This session calls for gathering the open source community of developers and users in the various fields of hydrology (surface and subsurface) and water resources management.
 * [HS3.3 Open Source Computing in Hydrology | PICO Session](http://meetingorganizer.copernicus.org/EGU2015/session/17607)
 
 ### FOSDEM, Brussels, 31 Jan - 1 Feb 2015
+FOSDEM is a free open source event bringing together about 5000 developers in Brussels, Belgium.
+The geospatial devroom is the place to talk about open, geo-related data and software and their ecosystem. This includes standards and tools, e.g. for spatial databases, and online mapping, geospatial services, used for collecting, storing, delivering, analysing, and visualizing puposes. Typical topics that will be covered are:
+
+* Web and desktop GIS applications
+* Interoperable geospatial web services and specifications
+* Collection of data using sensors/drones/satellites
+* Open hardware for geospatial applications
+* Geo-analytic algorithms/libraries
+* Geospatial extensions for classical databases (indexes, operations)
+* Dedicated databases
+
 * [Geospatial devroom Call 4 Paper](http://geofemengineering.blogspot.it/2014/10/call-for-papers-geospatial-devroom.html)
 
 ### FOSS4G-Europe 2015, Como, Italy, 13-18 July 2015
