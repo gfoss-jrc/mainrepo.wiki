@@ -9,6 +9,9 @@ List of GFOSS related conferences, conference-sessions, events, in the near futu
 ### FOSS4G-Europe 2015, Como, Italy, 13-18 July 2015
 * [Announce](http://www.osgeo.org/node/1470)
 
+### FOSS4G 2015, Seoul, Korea, 14-19 September 2015
+* [Web site](http://2015.foss4g.org/)
+
 
 # Past events:
 
