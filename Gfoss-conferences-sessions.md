@@ -16,12 +16,14 @@ The geospatial devroom is the place to talk about open, geo-related data and sof
 * Geospatial extensions for classical databases (indexes, operations)
 * Dedicated databases
 
-[Geospatial devroom Call 4 Paper](http://geofemengineering.blogspot.it/2014/10/call-for-papers-geospatial-devroom.html)
+* Follow this link for more information [Geospatial devroom Call 4 Paper](http://geofemengineering.blogspot.it/2014/10/call-for-papers-geospatial-devroom.html)
 
 ### FOSS4G-Europe 2015, Como, Italy, 13-18 July 2015
+The Conference aims to bring together FOSS4G users and developers worldwide and foster closer interactions with and amongst European communities in order to share ideas for improving geodata, software and applications, openness, and availability.
 * [Announce](http://www.osgeo.org/node/1470)
 
 ### FOSS4G 2015, Seoul, Korea, 14-19 September 2015
+FOSS4G Seoul 2015 will be the first time event outside of Roman alphabet world.
 * [Web site](http://2015.foss4g.org/)
 
 ### International conference GIS Ostrava 2015, January 26 - 28, 2015 – Ostrava, The Czech Republic
