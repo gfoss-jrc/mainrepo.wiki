@@ -12,6 +12,12 @@ List of GFOSS related conferences, conference-sessions, events, in the near futu
 ### FOSS4G 2015, Seoul, Korea, 14-19 September 2015
 * [Web site](http://2015.foss4g.org/)
 
+### International conference GIS Ostrava 2015, January 26 - 28, 2015 – Ostrava, The Czech Republic
+The main objective of the conference is to present and discuss new methods, issues and challenges encountered in all steps of gradual development, maintenance and utilization of digital surface models and their integration with various spatial data and models.
+* Deadline for full papers submission due: December 1, 2014.
+* [Registration of papers](http://gis.vsb.cz/gisostrava/authors.php#registration)
+* [More information](http://gis.vsb.cz/gisostrava/index.php)
+
 
 # Past events:
 
