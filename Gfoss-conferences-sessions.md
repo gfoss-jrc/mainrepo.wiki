@@ -16,7 +16,7 @@ The geospatial devroom is the place to talk about open, geo-related data and sof
 * Geospatial extensions for classical databases (indexes, operations)
 * Dedicated databases
 
-* [Geospatial devroom Call 4 Paper](http://geofemengineering.blogspot.it/2014/10/call-for-papers-geospatial-devroom.html)
+[Geospatial devroom Call 4 Paper](http://geofemengineering.blogspot.it/2014/10/call-for-papers-geospatial-devroom.html)
 
 ### FOSS4G-Europe 2015, Como, Italy, 13-18 July 2015
 * [Announce](http://www.osgeo.org/node/1470)
