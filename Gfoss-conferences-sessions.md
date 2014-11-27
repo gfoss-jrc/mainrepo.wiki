@@ -10,7 +10,7 @@ List of GFOSS related conferences and conference-sessions in the near future:
 * [Announce](http://www.osgeo.org/node/1470)
 
 
-Past events:
+# Past events:
 
 ### EGU, Vienna, 27 April – 02 May 2014 (Deadline 16 January 2014)
 * ESSI2.7 Free and Open Source Software (FOSS) for Geoinformatics and Geosciences
@@ -23,8 +23,8 @@ http://meetingorganizer.copernicus.org/EGU2014/session/14311
 The procedure to send the abstracts can be found [here](http://idra14.it/?q=content/info-call-abstracts-e-registrazione-al-sito) , while the sessions are listed [here](http://idra14.it/?q=content/lista-sessioni). Contributions should be submitted by 15th March.
 
 
-## Events
+### OSGeo Code Sprint 2014
 * [Vienna Code Sprint 2014](http://wiki.osgeo.org/wiki/Vienna_Code_Sprint_2014)
 
-## Other conferences on FOSS
+### FOSDEM
 * [FOSDEM 2014](https://fosdem.org/2014/) 1-2 Feb 2014 Brussels
