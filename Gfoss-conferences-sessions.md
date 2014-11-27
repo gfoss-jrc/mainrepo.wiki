@@ -1,4 +1,4 @@
-List of GFOSS related conferences and conference-sessions in the near future:
+List of GFOSS related conferences, conference-sessions, events, in the near future:
 
 ### EGU, Vienna, 12-17 April 2015
 * [HS3.3 Open Source Computing in Hydrology | PICO Session](http://meetingorganizer.copernicus.org/EGU2015/session/17607)
