@@ -1,3 +1,7 @@
+# FOSS4GAcademy
+
+The [FOSS4G Academy](https://github.com/FOSS4GAcademy) is dedicated to supporting the latest in FOSS4G training and education.
+
 # Git
 
 * Git [tutorial] (https://github.com/seanmcnamara/git-tutorial/blob/master/git-how-to.txt)
