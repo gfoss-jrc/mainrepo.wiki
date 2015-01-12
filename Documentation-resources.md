@@ -31,6 +31,16 @@ The [FOSS4G Academy](https://github.com/FOSS4GAcademy) is dedicated to supportin
 
 * GRASS user [Mailing List] (http://lists.osgeo.org/listinfo/grass-user)
 
+# Orfeo ToolBox (OTB)
+
+* [Documentation page](http://www.orfeo-toolbox.org/otb/documentation.html)
+
+* [FAQ](http://www.orfeo-toolbox.org/SoftwareGuide/FAQ.html)
+
+* [The Orfeo ToolBox Cookbook, a guide for non-developers](http://www.orfeo-toolbox.org/CookBook/)
+
+* [The new tutorial](http://sourceforge.net/projects/orfeo-toolbox/files/OTBCourses-4.2.pdf/download)
+
 # OSGeo
 
 * The [Open Source Geospatial Foundation] (http://www.osgeo.org/)
