@@ -1,3 +1,5 @@
+Here's a collection of online resources. Check also [this github repo](https://github.com/vhf/free-programming-books) for an extensive collection.
+
 # FOSS4GAcademy
 
 The [FOSS4G Academy](https://github.com/FOSS4GAcademy) is dedicated to supporting the latest in FOSS4G training and education.
