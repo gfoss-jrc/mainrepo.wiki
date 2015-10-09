@@ -63,6 +63,10 @@ The [FOSS4G Academy](https://github.com/FOSS4GAcademy) is dedicated to supportin
 
 * [PySAL] (https://geodacenter.asu.edu/projects/pysal#!): Open Source Python Library for Spatial Analytical Functions. And [here] (http://bit.ly/168a9h7) some workshop material.
 
+* [Python lectures] (https://github.com/rajathkumarmp/Python-Lectures) in iPython notebook
+
+* [sentinelsat] (http://fernerkundung.github.io/download-sentinel-images-with-python/) : Download Sentinel images with Python
+
 # R
 
 * [Stacked area plots in R](http://menugget.blogspot.it/2013/12/data-mountains-and-streams-stacked-area.html)
