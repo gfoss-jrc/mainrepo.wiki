@@ -67,7 +67,7 @@ The [FOSS4G Academy](https://github.com/FOSS4GAcademy) is dedicated to supportin
 
 * [sentinelsat] (http://fernerkundung.github.io/download-sentinel-images-with-python/) : Download Sentinel images with Python
 
-* [Python 3 in ITA] (http://gpiancastelli.altervista.org/dip3-it/) The translation in Italian of the famous Dive into Python 3
+* [Immersione in Python 3] (http://gpiancastelli.altervista.org/dip3-it/) The translation in Italian of the famous Dive into Python 3
 
 # R
 
