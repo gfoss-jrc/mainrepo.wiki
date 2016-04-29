@@ -95,6 +95,8 @@ The [FOSS4G Academy](https://github.com/FOSS4GAcademy) is dedicated to supportin
 
 * [Rseek](http://www.rseek.org/)
 
+* [R for spatial analysis and mapping - educational material for self learning or courses](https://github.com/nickbearman/intro-r-spatial-analysis)
+
 # Redmine
 
 * [Redmine](http://www.redmine.org/)
