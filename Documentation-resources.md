@@ -29,6 +29,8 @@ The [FOSS4G Academy](https://github.com/FOSS4GAcademy) is dedicated to supportin
 
 * First day GRASS [documentation] (http://grasswiki.osgeo.org/wiki/GRASS_Help#First_Day_Documentation)
 
+* [How to write a Python GRASS GIS 7 addon](https://github.com/wenzeslaus/python-grass-addon)
+
 * GRASS GIS [Tutorials] (http://grass.osgeo.org/documentation/tutorials/)
 
 * GRASS user [Mailing List] (http://lists.osgeo.org/listinfo/grass-user)
