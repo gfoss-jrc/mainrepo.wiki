@@ -1,4 +1,8 @@
-## Next meeting: Fri 12 Sep - 12.30h Raffaello 2a
+# Next meetings: Watch this wiki page to keep up-to-date https://grasswiki.osgeo.org/wiki/GRASS_GIS_Ispra_meetups_2016
+
+# Past meetings history
+
+## Fri 12 Sep - 12.30h Raffaello 2a
 
 ### Agenda
 
@@ -10,8 +14,6 @@
 * Standalone [script](https://github.com/gfoss-jrc/mainrepo/blob/master/aggregation.py) for [raster aggregation](https://github.com/gfoss-jrc/mainrepo/wiki/raster-aggregation) and discussion on further developments --Giovanni Caudullo
 * Git, GitHub and [Redmine](http://www.redmine.org/) to manage the work flow with collaborators --Javier, Margherita
 * ..
-
-# Past meetings history
 
 ## Wed 26 Feb - 12.30h Raffaello 26a
 
